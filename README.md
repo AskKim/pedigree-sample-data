@@ -5,7 +5,7 @@ Sample herd datasets, inline placeholder photo (96x128, 313-byte PNG data URL), 
 - **Version:** `0.1.0-alpha.1` (Alpha V1)
 - **Default status:** `hidden`
 - **License:** `AGPL-3.0-or-later` (dual-licensed with `Apache-2.0`; see `NOTICE`)
-- **Source files:** 19 files under `src/plugin/`
+- **Source files:** 18 files under `src/plugin/`
 
 ## Build & Verify
 
