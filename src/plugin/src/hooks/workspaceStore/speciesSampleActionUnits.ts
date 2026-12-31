@@ -10,26 +10,26 @@
  * joins that already-excluded chunk and loads on first use. Offline-capable species actions and
  * purge helpers stay in `speciesDataActionUnits.ts`.
  */
-import { requireAdapter } from '../../domain/models/helpers';
+import { requireAdapter } from '@askkim/pedigree-host/domain/models/helpers';
 import {
   isSampleTestingId,
   PREDEFINED_SPECIES_PRESETS,
   type WorkspaceSettings,
   type WorkspaceSnapshot,
   editedSampleAnimalsSentence,
-} from '../../domain/models';
+} from '@askkim/pedigree-host/domain/models';
 import { isAppRouteEnabled } from '../../app/ModuleHider';
 import { localSaveNotice } from '../../app/localSaveNotice';
 import { loadOnboarding, loadSampleData, runMutation } from './slicePorts';
 import type { SpeciesDataActionsDeps } from './speciesDataTypes';
-import { hasNonTestingWorkspaceData } from '../../domain/backupStatus';
+import { hasNonTestingWorkspaceData } from '@askkim/pedigree-host/domain/backupStatus';
 import {
   buildFilteredSampleBundles,
   clearedParentLinksSentence,
   mergeSampleBundles,
   writePurgedSnapshot,
 } from './speciesDataActionUnits';
-import { resolveOpeningPreviewGenerations } from '../../domain/pedigreeDepthRules';
+import { resolveOpeningPreviewGenerations } from '@askkim/pedigree-host/domain/pedigreeDepthRules';
 
 type SampleBundle = NonNullable<
   ReturnType<Awaited<ReturnType<typeof loadSampleData>>['buildSampleDataForSpecies']>

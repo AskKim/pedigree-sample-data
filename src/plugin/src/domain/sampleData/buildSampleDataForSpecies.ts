@@ -8,7 +8,7 @@
  * Builds the complete sample herd bundle for one species: animals, cages, breedings, tasks and logs.
  */
 
-import { parseGenotypeString } from '../geneticsEngine';
+import { parseGenotypeString } from '@askkim/pedigree-host/domain/geneticsEngine';
 
 import {
   addDaysIso,
@@ -29,10 +29,10 @@ import {
   ShowEvent,
   SpeciesProfile,
   todayDateIso,
-} from '../models';
-import { SLUG_NON_ALNUM_PATTERN } from '../inputSanitization';
-import { calculatePairingCoi } from '../pedigreeCalculator';
-import { generateCascadedTasksForBreeding } from '../taskMaster';
+} from '@askkim/pedigree-host/domain/models';
+import { SLUG_NON_ALNUM_PATTERN } from '@askkim/pedigree-host/domain/inputSanitization';
+import { calculatePairingCoi } from '@askkim/pedigree-host/domain/pedigreeCalculator';
+import { generateCascadedTasksForBreeding } from '@askkim/pedigree-host/domain/taskMaster';
 import {
   SECOND_BREED_BY_SPECIES,
   SPECIES_SEED_SPECS,

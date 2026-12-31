@@ -8,8 +8,8 @@
  * Reload filter for sample bundles: drops seed rows already present and keeps the keeper memo.
  */
 
-import { buildSampleSpeciesMemo, isSameSpecies } from '../models';
-import type { WorkspaceSnapshot } from '../models';
+import { buildSampleSpeciesMemo, isSameSpecies } from '@askkim/pedigree-host/domain/models';
+import type { WorkspaceSnapshot } from '@askkim/pedigree-host/domain/models';
 import type { SpeciesSeedBundle } from './sampleAncestors';
 
 /**

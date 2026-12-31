@@ -28,9 +28,9 @@
 
 import { ChevronDown, Database, Sparkles, Trash2 } from 'lucide-react';
 import { useEffect, useLayoutEffect, useMemo, useRef, useState, type KeyboardEvent as ReactKeyboardEvent } from 'react';
-import { countSpeciesTestingRecords, type WorkspaceSnapshot } from '../domain/models';
-import { evaluateSetupState } from '../domain/onboarding';
-import { countEditedSampleAnimals, editedSampleAnimalsSentence } from '../domain/models';
+import { countSpeciesTestingRecords, type WorkspaceSnapshot } from '@askkim/pedigree-host/domain/models';
+import { evaluateSetupState } from '@askkim/pedigree-host/domain/onboarding';
+import { countEditedSampleAnimals, editedSampleAnimalsSentence } from '@askkim/pedigree-host/domain/models';
 
 /** Arrow, Home and End step over the enabled menu items, wrapping like the BreedPicker pattern. */
 const TITLE = 'text-xs font-semibold text-[var(--workspace-ink)]';

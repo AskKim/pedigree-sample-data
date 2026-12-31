@@ -1,6 +1,6 @@
 {
   "name": "@askkim/pedigree-sample-data",
-  "version": "0.1.0-alpha.2",
+  "version": "0.1.0-alpha.3",
   "private": false,
   "description": "Sample herd datasets, inline placeholder photo, UI notices, and test fixture builders for The Free Pedigree Project.",
   "license": "AGPL-3.0-or-later",

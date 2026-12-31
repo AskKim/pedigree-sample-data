@@ -14,9 +14,9 @@
 
 import { AlertTriangle, Sparkles, Trash2 } from 'lucide-react';
 import { useMemo, useState } from 'react';
-import type { WorkspaceSnapshot } from '../domain/models';
+import type { WorkspaceSnapshot } from '@askkim/pedigree-host/domain/models';
 import { evaluateSampleDataNudges, formatSampleDataRemoval } from '../domain/sampleDataNudges';
-import { ConfirmDeletePrompt } from './ConfirmDeletePrompt';
+import { ConfirmDeletePrompt } from '@askkim/pedigree-host/components/ConfirmDeletePrompt';
 
 interface SampleDataNudgesProps {
   snapshot: WorkspaceSnapshot;

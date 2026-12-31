@@ -21,12 +21,12 @@
  * place its keeper-facing sentence lives, so the review dialog and the Settings panel cannot drift.
  */
 import { escapeIcsText } from '@engine/codecs/textFormats';
-import { addDaysIso, todayDateIso } from './models';
-import type { Animal, SpeciesProfile } from './models';
+import { addDaysIso, todayDateIso } from '@askkim/pedigree-host/domain/models';
+import type { Animal, SpeciesProfile } from '@askkim/pedigree-host/domain/models';
 import {
   normalizeCalendarImportSettings,
   speciesCodeFor,
-} from './calendarImportSettings';
+} from '@askkim/pedigree-host/domain/calendarImportSettings';
 
 interface CalendarImportSampleInput {
   speciesProfiles: SpeciesProfile[];

@@ -17,7 +17,7 @@ import {
   nowIsoUtc,
   type Animal,
   type WorkspaceSnapshot,
-} from './models';
+} from '@askkim/pedigree-host/domain/models';
 
 type PurgeMode = 'seed' | 'real' | 'all';
 type Counter = { n: number };

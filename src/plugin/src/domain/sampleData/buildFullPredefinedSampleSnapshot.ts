@@ -24,7 +24,7 @@ import {
   WorkspaceSnapshot,
   WorkspaceTask,
   WoolHarvest,
-} from '../models';
+} from '@askkim/pedigree-host/domain/models';
 import { buildSampleDataForSpecies } from './buildSampleDataForSpecies';
 
 /**

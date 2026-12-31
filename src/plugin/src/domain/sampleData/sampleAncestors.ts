@@ -20,7 +20,7 @@ import type {
   SpeciesProfile,
   WoolHarvest,
   WorkspaceTask,
-} from '../models';
+} from '@askkim/pedigree-host/domain/models';
 import { seedId } from './seedSpecs';
 import type { SeedFamilySpec } from './seedSpecs';
 

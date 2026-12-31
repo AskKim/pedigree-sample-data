@@ -11,7 +11,7 @@
  * every automatic path lands on `buildEmptyShellSnapshot()` instead.
  */
 
-import type { WorkspaceSnapshot } from '../domain/models';
+import type { WorkspaceSnapshot } from '@askkim/pedigree-host/domain/models';
 
 /** Builds the sample-herd snapshot. Callers must have an explicit user choice behind the call. */
 export async function buildSampleSeedSnapshot(): Promise<WorkspaceSnapshot> {

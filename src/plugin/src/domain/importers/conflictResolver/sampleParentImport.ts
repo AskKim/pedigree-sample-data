@@ -9,8 +9,8 @@
  */
 
 import { fnv1a32Base36 } from '@engine/primitives/crypto';
-import { Animal, BreedingRecord, collectSampleManagedAnimalIds, formatCountNoun, isSameSpecies, isSampleTestingId } from '../../models';
-import { normStr } from './preexistingMatchIndex';
+import { Animal, BreedingRecord, collectSampleManagedAnimalIds, formatCountNoun, isSameSpecies, isSampleTestingId } from '@askkim/pedigree-host/domain/models';
+import { normStr } from '@askkim/pedigree-host/domain/importers/conflictResolver/preexistingMatchIndex';
 
 /**
  * What the keeper chose for imported animals a sample parent would make sample data.

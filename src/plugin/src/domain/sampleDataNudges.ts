@@ -19,7 +19,7 @@ import {
   isSampleTestingId,
   isSameSpecies,
   type WorkspaceSnapshot,
-} from './models';
+} from '@askkim/pedigree-host/domain/models';
 
 interface SampleDataNudgeRow {
   speciesName: string;
