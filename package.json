@@ -1,6 +1,6 @@
 {
   "name": "@askkim/pedigree-sample-data",
-  "version": "0.1.0-alpha.1",
+  "version": "0.1.0-alpha.2",
   "private": false,
   "description": "Sample herd datasets, inline placeholder photo, UI notices, and test fixture builders for The Free Pedigree Project.",
   "license": "AGPL-3.0-or-later",
@@ -25,7 +25,23 @@
       "types": "./dist/pluginManifest.d.ts",
       "import": "./dist/pluginManifest.js"
     },
-    "./source/*": "./src/plugin/*"
+    "./source/*": "./src/plugin/*",
+    "./SampleDataModuleNote": {
+      "types": "./src/plugin/src/components/SampleDataModuleNote.tsx",
+      "import": "./src/plugin/src/components/SampleDataModuleNote.tsx"
+    },
+    "./SampleParentWarning": {
+      "types": "./src/plugin/src/components/SampleParentWarning.tsx",
+      "import": "./src/plugin/src/components/SampleParentWarning.tsx"
+    },
+    "./samplePhoto": {
+      "types": "./src/plugin/src/domain/sampleData/samplePhoto.ts",
+      "import": "./src/plugin/src/domain/sampleData/samplePhoto.ts"
+    },
+    "./seedSpecs": {
+      "types": "./src/plugin/src/domain/sampleData/seedSpecs.ts",
+      "import": "./src/plugin/src/domain/sampleData/seedSpecs.ts"
+    }
   },
   "files": [
     "dist",

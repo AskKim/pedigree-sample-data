@@ -2,7 +2,7 @@
 
 Sample herd datasets, inline placeholder photo (96x128, 313-byte PNG data URL), UI notices, and test fixture builders for The Free Pedigree Project.
 
-- **Version:** `0.1.0-alpha.1` (Alpha V1)
+- **Version:** `0.1.0-alpha.2` (Alpha V1)
 - **Default status:** `hidden`
 - **License:** `AGPL-3.0-or-later` (dual-licensed with `Apache-2.0`; see `NOTICE`)
 - **Source files:** 18 files under `src/plugin/`
